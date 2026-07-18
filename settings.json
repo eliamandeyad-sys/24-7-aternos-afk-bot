@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "LOOKOUT",
+    "username": "Wembo",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "Vaniilla.aternos.me",
-    "port": 23537,
+    "ip": "JUSTVANILLAA.aternos.me",
+    "port": 28197,
     "version": "1.20.1",
     "try-creative": false
   },
